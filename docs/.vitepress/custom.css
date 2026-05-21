@@ -1,0 +1,14 @@
+:root {
+  --vp-c-brand-1: #2563eb;
+  --vp-c-brand-2: #1d4ed8;
+  --vp-c-brand-3: #60a5fa;
+}
+
+.VPHomeHero .name,
+.VPHomeHero .text {
+  max-width: 760px;
+}
+
+.VPFeature {
+  border-radius: 8px !important;
+}
